@@ -1,0 +1,41 @@
+﻿prenom;nom;email;numero de telephone;poste;genre;date de naissance;date d'embauche;salaire annuel brut;departement;adresse
+Thomas;Lefevre;thomas.lefevre@entreprise.com;0645413827;Engineering Manager;H;19/02/1970;01/01/2021;51140;Engineering;56 Rue de Rivoli, 59000 Lille
+Guillaume;Petit;guillaume.petit@entreprise.com;0693997963;Content Manager;H;26/05/1967;23/03/2015;49848;Marketing;88 Rue de la Gare, 13001 Marseille
+Clément;Simon;clement.simon@entreprise.com;0623215822;Contrôleur de Gestion;H;26/05/1966;15/12/2015;77142;Finance;32 Rue des Fleurs, 69001 Lyon
+Marion;Morel;marion.morel@entreprise.com;0689568334;Développeur Fullstack;F;03/05/1990;13/02/2018;63217;Engineering;117 Avenue des Champs-Élysées, 13001 Marseille
+Emma;Petit;emma.petit@entreprise.com;0695449997;Développeur Frontend;F;24/09/1994;15/03/2018;69867;Engineering;70 Rue de Rivoli, 44000 Nantes
+Alexandre;Bernard;alexandre.bernard@entreprise.com;0650614418;Chef de Produit;H;21/04/1984;21/07/2022;51035;Marketing;37 Rue de la Gare, 13001 Marseille
+Mathieu;Roux;mathieu.roux@entreprise.com;0678438464;Gestionnaire de Paie;H;17/03/1990;25/02/2022;38087;RH;29 Boulevard Haussmann, 13001 Marseille
+Pauline;Dubois;pauline.dubois@entreprise.com;0659588669;Analyste Financier;F;18/11/1997;11/11/2022;49310;Finance;76 Rue des Fleurs, 13001 Marseille
+Marie;Lefevre;marie.lefevre@entreprise.com;0643743274;Engineering Manager;F;17/11/1985;05/04/2024;69504;Engineering;42 Rue de la Paix, 35000 Rennes
+Sarah;Martin;sarah.martin@entreprise.com;0624564940;Ingénieur DevOps;F;03/02/1968;27/08/2026;49535;Engineering;137 Boulevard Haussmann, 13001 Marseille
+Julie;Richard;julie.richard@entreprise.com;0643778764;Chef de Produit;F;10/12/1992;21/11/2021;48236;Marketing;113 Boulevard de la Liberté, 69001 Lyon
+Alexandre;Dubois;alexandre.dubois@entreprise.com;0653128580;Chef de Produit;H;03/01/1990;02/11/2026;43501;Marketing;18 Rue de la Paix, 44000 Nantes
+Guillaume;Durand;guillaume.durand@entreprise.com;0645957237;Chef de Produit;H;08/08/1968;07/07/2022;39090;Marketing;25 Rue des Fleurs, 44000 Nantes
+Laura;Garcia;laura.garcia@entreprise.com;0616969392;Développeur Fullstack;F;11/12/1979;07/04/2016;57465;Engineering;138 Boulevard de la Liberté, 13001 Marseille
+Camille;Leroy;camille.leroy@entreprise.com;0669411966;Développeur Fullstack;F;03/01/1970;14/03/2018;76826;Engineering;124 Rue de Rivoli, 67000 Strasbourg
+Nicolas;Lefebvre;nicolas.lefebvre@entreprise.com;0610594368;Directeur Financier;H;23/11/1969;07/03/2022;61445;Finance;56 Rue de la Paix, 35000 Rennes
+Mathieu;Simon;mathieu.simon@entreprise.com;0617168471;Responsable Marketing;H;28/02/1972;20/02/2017;38226;Marketing;61 Rue des Fleurs, 69001 Lyon
+Romain;Fournier;romain.fournier@entreprise.com;0615892063;Contrôleur de Gestion;H;23/11/1991;09/04/2020;67938;Finance;34 Rue de la Gare, 33000 Bordeaux
+Océane;Mercier;oceane.mercier@entreprise.com;0619116889;Développeur Fullstack;F;17/04/1970;12/03/2019;49508;Engineering;63 Avenue des Champs-Élysées, 06000 Nice
+Antoine;Roux;antoine.roux@entreprise.com;0648889377;Engineering Manager;H;22/05/1969;09/03/2016;52564;Engineering;28 Boulevard Haussmann, 06000 Nice
+Pauline;Petit;pauline.petit@entreprise.com;0653369791;Directeur Financier;F;03/01/1988;27/07/2025;60132;Finance;12 Rue de la Paix, 44000 Nantes
+Kevin;Leroy;kevin.leroy@entreprise.com;0630668064;Développeur Fullstack;H;05/12/2000;27/01/2025;69196;Engineering;150 Boulevard Haussmann, 67000 Strasbourg
+Thomas;Moreau;thomas.moreau@entreprise.com;0656155536;Responsable Marketing;H;28/09/1982;24/10/2021;41064;Marketing;61 Boulevard Haussmann, 13001 Marseille
+Marie;Richard;marie.richard@entreprise.com;0652629541;Comptable;F;28/07/1998;08/08/2019;55079;Finance;118 Avenue des Champs-Élysées, 06000 Nice
+Alexandre;Martin;alexandre.martin@entreprise.com;0694346152;Analyste Financier;H;21/06/1987;22/07/2023;77141;Finance;85 Rue de la Paix, 69001 Lyon
+Camille;Vincent;camille.vincent@entreprise.com;0643142386;Gestionnaire de Paie;F;20/07/1984;13/02/2023;47457;RH;66 Rue de la Paix, 67000 Strasbourg
+Guillaume;Roux;guillaume.roux@entreprise.com;0697953556;Responsable RH;H;11/10/1983;24/02/2025;54681;RH;130 Rue de la Gare, 67000 Strasbourg
+Laura;Andre;laura.andre@entreprise.com;0647802634;Directeur des Ressources Humaines;F;19/10/1993;18/07/2019;35026;RH;78 Rue de la Gare, 31000 Toulouse
+Marine;Vincent;marine.vincent@entreprise.com;0687935169;Directeur des Ressources Humaines;F;16/09/1991;22/03/2026;40557;RH;73 Avenue des Champs-Élysées, 69001 Lyon
+Kevin;Moreau;kevin.moreau@entreprise.com;0638352813;Ingénieur DevOps;H;28/10/1974;14/08/2016;82727;Engineering;50 Rue des Fleurs, 33000 Bordeaux
+Manon;Robert;manon.robert@entreprise.com;0693981023;Chargé de Recrutement;F;17/12/1993;18/01/2022;51331;RH;32 Boulevard de la Liberté, 13001 Marseille
+Aurélie;Bertrand;aurelie.bertrand@entreprise.com;0681865066;Directeur des Ressources Humaines;F;28/12/1994;09/08/2022;51203;RH;71 Boulevard de la Liberté, 31000 Toulouse
+Sarah;Dubois;sarah.dubois@entreprise.com;0646404452;Analyste Financier;F;08/03/1996;05/12/2023;56021;Finance;17 Rue des Fleurs, 67000 Strasbourg
+Julie;Garcia;julie.garcia@entreprise.com;0663173663;Responsable RH;F;16/07/1968;10/06/2015;60558;RH;108 Rue de Rivoli, 33000 Bordeaux
+Julien;Michel;julien.michel@entreprise.com;0672135953;Chargé de Recrutement;H;20/03/1975;13/01/2023;36776;RH;22 Rue des Fleurs, 13001 Marseille
+Camille;Bernard;camille.bernard@entreprise.com;0643585137;Gestionnaire de Paie;F;09/07/1983;27/05/2021;40367;RH;121 Rue de la Paix, 59000 Lille
+Maxime;Durand;maxime.durand@entreprise.com;0693189315;Ingénieur DevOps;H;20/01/1992;05/04/2017;76035;Engineering;30 Rue de Rivoli, 33000 Bordeaux
+Marine;Laurent;marine.laurent@entreprise.com;0631878724;Community Manager;F;01/10/1998;22/10/2023;65754;Marketing;97 Rue des Fleurs, 31000 Toulouse
+Romain;Andre;romain.andre@entreprise.com;0690412399;Analyste Financier;H;12/01/1968;22/07/2023;66285;Finance;18 Avenue des Champs-Élysées, 75001 Paris
+Marion;David;marion.david@entreprise.com;0623655691;Chargé de Recrutement;F;24/03/1977;09/11/2023;66686;RH;120 Rue des Fleurs, 35000 Rennes
